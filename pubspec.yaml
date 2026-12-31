@@ -1,0 +1,27 @@
+name: pylon_chat
+description: Unofficial Flutter wrapper for the Pylon support chat widget. Shows Pylon's chat popup in a WebView. Not affiliated with Pylon.
+version: 0.1.0
+repository: https://github.com/subarnaPdl/pylon_chat
+
+topics:
+  - chat
+  - support
+  - customer-support
+
+platforms:
+  android:
+  ios:
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_inappwebview: ^6.2.0-beta.3
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  material_ui: ^1.14.0
